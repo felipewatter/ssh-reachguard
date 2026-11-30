@@ -1,4 +1,4 @@
-# Arquitetura — SSH ReachGuard 1.0.0
+# Arquitetura — SSH ReachGuard 1.0.1
 
 ## Fluxo de dados
 

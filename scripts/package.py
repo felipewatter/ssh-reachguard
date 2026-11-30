@@ -12,7 +12,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
-FILENAME = 'ssh-reachguard-v1.0.0-source.zip'
+FILENAME = 'ssh-reachguard-v1.0.1-source.zip'
 HEAD = {'.gitignore', 'LICENSE', 'README.md', 'README.en.md', 'SECURITY.md',
         'CHANGELOG.md', 'CONTRIBUTING.md', 'RELEASE_NOTES.md', 'pyproject.toml'}
 PREFIXES = ('src/', 'tests/', 'docs/', 'examples/', 'scripts/', '.github/workflows/', '.github/')

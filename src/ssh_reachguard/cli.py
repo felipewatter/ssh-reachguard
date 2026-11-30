@@ -13,7 +13,7 @@ from .parser import InputError
 
 def _args(argv: list[str] | None) -> argparse.Namespace:
     p = argparse.ArgumentParser(prog='sshreachguard', description='SSH authorized_keys reachability and regression gate (offline model).')
-    p.add_argument('--version', action='version', version='SSH ReachGuard 1.0.0')
+    p.add_argument('--version', action='version', version='SSH ReachGuard 1.0.1')
     sub = p.add_subparsers(dest='operation', required=True)
     for cmd in ('audit', 'explain', 'assert', 'compare'):
         t = sub.add_parser(cmd)

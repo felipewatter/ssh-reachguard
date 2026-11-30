@@ -12,7 +12,7 @@
 
 **[English documentation](README.en.md) · [Arquitetura](docs/ARCHITECTURE.md) · [Semântica e limites](docs/SEMANTICS.md) · [Controles](docs/RULES.md) · [Modelo de ameaças](docs/THREAT_MODEL.md) · [Validação](docs/VALIDATION.md)**
 
-Desenvolvido por [Felipe Silva](https://github.com/felipewatter) · Versão **1.0.0**
+Desenvolvido por [Felipe Silva](https://github.com/felipewatter) · Versão **1.0.1**
 
 </div>
 
@@ -212,7 +212,7 @@ O workflow `.github/workflows/ci.yml` executa as seguintes validações após pu
 1. Instalação e testes (`unittest`) no **Ubuntu** e **Windows**, versões **Python 3.11 e 3.13**.
 2. Compilação de sintaxe, execução do baseline, da matriz e comprovação de falha no cenário inseguro.
 3. Empacotamento determinístico, integridade de ZIP e validação contra publicação de materiais privados.
-4. No push para `main`, **somente após toda a matriz passar**, geração do release `v1.0.0` com ZIP e arquivo `.sha256`. Se esse release já existir, o job não o substitui.
+4. No push para `main`, **somente após toda a matriz passar**, geração do release `v1.0.1` com ZIP e arquivo `.sha256`. Se esse release já existir, o job não o substitui.
 
 O badge passa a refletir execução real apenas depois da publicação do repositório e da CI no GitHub.
 
@@ -288,4 +288,4 @@ ssh-reachguard/
 
 **Contribuições:** veja [CONTRIBUTING.md](CONTRIBUTING.md). **Licença:** [MIT](LICENSE).
 
-**Estado:** versão inicial 1.0.0, projeto de engenharia/estudo, sem auditoria independente. Não use a ausência de findings como prova de segurança de um ambiente real.
+**Estado:** versão de manutenção 1.0.1, projeto de engenharia/estudo, sem auditoria independente. Não use a ausência de findings como prova de segurança de um ambiente real.

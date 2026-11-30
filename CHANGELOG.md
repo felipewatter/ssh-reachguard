@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 1.0.1 — 2026-11-30
+
+- Atualiza checkout, setup-python e limite de setuptools após aprovação do CI.
+- Sincroniza a versão da CLI, SARIF, pacote e documentação.
+- Mantém a publicação condicionada à matriz de testes e preserva tags anteriores.
+
+
 ## 1.0.0 — 2026-11-10
 
 - Inventário SSH offline com owners ativos/desativados, hosts, contas e authorized_keys.

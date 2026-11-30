@@ -51,6 +51,6 @@ python -m compileall -q src tests scripts
 python scripts/package.py
 ```
 
-CI covers Ubuntu and Windows with Python 3.11/3.13. Only a successful full matrix may publish the v1.0.0 release. **Release and CI badges describe real GitHub results only once the repository has been published and the workflows have run.**
+CI covers Ubuntu and Windows with Python 3.11/3.13. Only a successful full matrix may publish the v1.0.1 release. **Release and CI badges describe real GitHub results only once the repository has been published and the workflows have run.**
 
-Created by [Felipe Silva](https://github.com/felipewatter). MIT-licensed. This is an engineering/educational v1.0.0 release; it has not received an independent security audit.
+Created by [Felipe Silva](https://github.com/felipewatter). MIT-licensed. This is an engineering/educational v1.0.1 release; it has not received an independent security audit.

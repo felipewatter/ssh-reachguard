@@ -86,7 +86,7 @@ def sarif(findings: list[dict]) -> dict:
         '$schema': 'https://json.schemastore.org/sarif-2.1.0.json',
         'version': '2.1.0',
         'runs': [{
-            'tool': {'driver': {'name': 'SSH ReachGuard', 'version': '1.0.0',
+            'tool': {'driver': {'name': 'SSH ReachGuard', 'version': '1.0.1',
                                 'informationUri': 'https://github.com/felipewatter/ssh-reachguard',
                                 'rules': [{'id': code, 'shortDescription': {'text': desc}}
                                           for code, desc in RULES.items()]}},

@@ -58,7 +58,7 @@ jobs:
         run: python scripts/package.py
 
   release:
-    name: Publish v1.0.0 only after full successful matrix
+    name: Publish v1.0.1 only after full successful matrix
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: [test]
     runs-on: ubuntu-latest
@@ -80,7 +80,7 @@ jobs:
           import tomllib
           from pathlib import Path
           project = tomllib.loads(Path('pyproject.toml').read_text(encoding='utf-8'))
-          assert project['project']['version'] == '1.0.0'
+          assert project['project']['version'] == '1.0.1'
           assert Path('RELEASE_NOTES.md').exists()
       - name: Deterministic source archive
         run: python scripts/package.py
@@ -90,14 +90,15 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          TAG='v1.0.0'
+          TAG='v1.0.1'
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" = "$GITHUB_SHA"
           if gh release view "$TAG" >/dev/null 2>&1; then
             echo "Release $TAG already exists; refusing to replace its assets."
             exit 0
           fi
           gh release create "$TAG" \
-            dist/ssh-reachguard-v1.0.0-source.zip \
-            dist/ssh-reachguard-v1.0.0-source.zip.sha256 \
+            dist/ssh-reachguard-v1.0.1-source.zip \
+            dist/ssh-reachguard-v1.0.1-source.zip.sha256 \
             --target "$GITHUB_SHA" \
-            --title "SSH ReachGuard v1.0.0" \
+            --title "SSH ReachGuard v1.0.1" \
             --notes-file RELEASE_NOTES.md
